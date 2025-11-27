@@ -1,0 +1,5 @@
+comune_nome: "Comune di Esempio"
+timezone: "Europe/Rome"
+features:
+  gis: false
+  reports: true
